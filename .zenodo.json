@@ -1,0 +1,28 @@
+{
+  "title": "A ciphered memorandum on a mustering place, Hesse-Darmstadt 1644: transcription, key and partial reading",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "description": "Machine-assisted partial reading of an unsigned German memorandum of 1644 (Hessisches Staatsarchiv Darmstadt, D 4 Nr. 115/5, images 12-13), with transcription, key, word list, English translation and replay script. The letter values were recovered from the cipher signs and agree with a decipherment of the time in two letters of November 1643 (D 4 Nr. 113/9) in 227 of 243 signs. Internal count 223 of 231 words; 176 of 231 if only nulls shown by those letters are accepted. The 73 code signs are unproven and stay open or marked as probable.",
+  "creators": [
+    {
+      "name": "Vander Galien, Craig",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0002-7714-2210"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "historical cryptography",
+    "Hesse-Darmstadt",
+    "Thirty Years' War",
+    "homophonic cipher",
+    "German"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/CraigVG/cobe-1644-pronota-cipher",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
