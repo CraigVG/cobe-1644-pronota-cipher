@@ -55,4 +55,4 @@ Images are linked, not copied. See [SOURCES_AND_RIGHTS.md](SOURCES_AND_RIGHTS.md
 
 Anthropic Claude transcribed the text, recovered the key and drafted the reading and the translation. OpenAI Codex made the earlier partial reading. It later checked this one: it copied 21 lines without seeing the transcription, aligned the two glossed letters itself, and corrected the counts and several claims. Claude also coordinated the work. No human specialist has checked the reading word by word. Craig Vander Galien directs the research and is responsible for the edition.
 
-Zenodo DOI: pending.
+Zenodo: version 1.0.0 [10.5281/zenodo.25074616](https://doi.org/10.5281/zenodo.25074616), all versions [10.5281/zenodo.25074615](https://doi.org/10.5281/zenodo.25074615).
