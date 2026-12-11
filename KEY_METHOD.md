@@ -62,11 +62,11 @@ If no null at all were allowed inside a word, 132 words would remain.
 
 Cyphersolver publishes the ciphered words of both letters as sign labels ([15 November](https://cyphersolver.com/todenwarth1643.html), [22 November](https://cyphersolver.com/todenwarth1643b.html), catalogue 2031). We applied our final key to the labels. Two labels seem to cover two shapes each: r (our r and hook) and z (our 2 and W).
 
-- **22 November: probably the same alphabet.** Among 5,000 random keys given the same freedom, none fits German as well. Four groups read as words where the page has no sure gloss: D2 "halben" ("der amnisti halben", because of the amnesty), D3 "ain", D7 "nicht", D12 "es". D17 contains "kosten", as glossed. Several groups remain unread, and D6 "amnistiam" fits only in part.
-- On this reading the triangle is a null, not a, and 3 is k, not o, as the published partial table has it.
+- **22 November: probably the same letter alphabet.** Among 5,000 random keys given the same freedom, none fits German as well. A later check (10 December 2026) fixed the map from the label descriptions before decoding: five consecutive signs of D17 give "koste" where the gloss has *kosten*, and five of D6 give "istia" in *amnistiam*. None of 20,000 random keys or 20,000 shuffled label maps did as well. No group is read from its first sign to its last. Proposed words: D2 "halben" and D7 "nicht" are the stronger, D3 "ain" and D12 "es" the weaker. D2 does have a damaged gloss, read *‹s›elbs*.
+- 3 = k fits here, not o as in the published partial table. Whether the triangle is a null in this letter is open: these labels cannot tell it apart from the other special signs.
 - **15 November: a different table.** Our key does no better there than random keys.
 
-We have not seen either image. Someone with access to the scans should check the labels. Every value is in [comparison_22nov1643_decoded.tsv](comparison_22nov1643_decoded.tsv). If the letter is accepted, it also supports i and l as nulls, and the conservative count rises from 176 to 180.
+We have not seen either image. Someone with access to the scans should check the labels. Every value is in [comparison_22nov1643_decoded.tsv](comparison_22nov1643_decoded.tsv). The signs i and l stand next to proposed words here, not inside glossed words, so this letter does not show them as nulls. The conservative count stays at 176. If they were accepted as nulls it would be 180 with i alone, 177 with l alone, and 181 with both (an earlier version of this page said 180 for both).
 
 ## Sheets that are not the key
 
