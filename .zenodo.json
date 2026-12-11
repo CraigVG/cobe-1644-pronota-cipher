@@ -1,8 +1,8 @@
 {
-  "title": "A ciphered memorandum on a mustering place, Hesse-Darmstadt 1644: transcription, key and partial reading",
-  "version": "1.0.0",
+  "title": "A ciphered memorandum on a mustering place, Hesse-Darmstadt 1644: ciphertext-only decipherment and comparison with the clear manuscripts",
+  "version": "1.1.0",
   "upload_type": "dataset",
-  "description": "Machine-assisted partial reading of an unsigned German memorandum of 1644 (Hessisches Staatsarchiv Darmstadt, D 4 Nr. 115/5, images 12-13), with transcription, key, word list, English translation and replay script. The letter values were recovered from the cipher signs and agree with a decipherment of the time in two letters of November 1643 (D 4 Nr. 113/9) in 227 of 243 signs. Internal count 223 of 231 words; 176 of 231 if only nulls shown by those letters are accepted. The 73 code signs are unproven and stay open or marked as probable.",
+  "description": "The ciphered Pronota of 1644 (HStAD D 4 Nr. 115/5, images 12–13) and their clear fair copy and draft (HStAD E 8 A Nr. 212/2, images 3–9). The key was first recovered from the cipher signs. Of 231 letter-spelled word slots, the original edition accepted 223 internally or 176 on a conservative threshold. Comparison with the fair copy confirms 217/223 and 172/176 word forms respectively, allowing for spelling, numeral notation and word division. The edition preserves the original proposals and gives all 73 code occurrences with their clear counterparts. The dataset includes diplomatic transcriptions, a slot-by-slot collation, an audit of proposed nulls, and an offline replay script.",
   "creators": [
     {
       "name": "Vander Galien, Craig",
